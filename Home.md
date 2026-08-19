@@ -1,60 +1,43 @@
-# SIMPAY
+# Product Wiki
 
-## Sistem Informasi Manajemen Pelayanan, Antrean, dan Layanan Medis Berbasis Web di Klinik Praktek Dokter Umum
+## SIMPAY
 
-SIMPAY adalah sistem berbasis web yang membantu dokter dan perawat dalam mengelola pelayanan, data pasien, antrean pemeriksaan, rekam medis, resep & obat, serta laporan klinik.
+> Sistem berbasis web untuk membantu dokter dan perawat mengelola informasi pasien dan pelayanan klinik dengan lebih cepat dan terstruktur.
 
-## 🎯 Tujuan Produk
+### Product Vision
 
-Membantu tenaga medis mengurangi pengelolaan administrasi yang masih manual sehingga informasi pasien dapat diakses lebih cepat, mengurangi beban administrasi, dan meminimalkan risiko kesalahan pencatatan.
+Membantu dokter dan perawat mengakses informasi pasien dengan cepat, mengurangi beban administrasi, dan meminimalkan risiko kesalahan pencatatan.
 
-## 👥 Target User
+### Current Status
 
-- Dokter
-- Perawat
-- Admin Klinik
+- Phase: Prototyping
+- Version: 0.1.0
+- Last Updated: 2026-08-19
 
-## ⭐ Core Value
+### Quick Navigation
 
-Memudahkan tenaga medis mengakses dan mengelola informasi pasien dalam satu sistem.
+1. [Product Plan](01-Product-Plan)
+2. [Problem Statement](02-Problem-Statement)
+3. [User Persona](03-User-Persona)
+4. [User Journey](04-User-Journey)
+5. [Product Requirements Document](05-Product-Requirements-Document)
+6. [Product Specification](06-Product-Specification)
+7. [User Stories](07-User-Stories)
+8. [User Flow](08-User-Flow)
+9. [Feature Specification](09-Feature-Specification)
+10. [MVP Scope](10-MVP-Scope)
+11. [Design Guidelines](11-Design-Guidelines)
+12. [Technical Specification](12-Technical-Specification)
+13. [Data Model](13-Data-Model)
+14. [API Specification](14-API-Specification)
+15. [Release Plan](15-Release-Plan)
 
-## 📌 Fitur Utama
+### Team
 
-1. Data Pasien
-2. Antrean Pemeriksaan
-3. Rekam Medis
-4. Resep & Obat
-5. Laporan
-
-## 📚 Product Documentation
-
-- [[01. Product Plan]]
-- [[02. Problem Statement]]
-- [[03. User Persona]]
-- [[04. User Journey]]
-- [[05. Product Requirements Document]]
-- [[06. Product Specification]]
-- [[07. User Stories]]
-- [[08. User Flow]]
-- [[09. Feature Specification]]
-- [[10. MVP Scope]]
-- [[11. Design Guidelines]]
-- [[12. Technical Specification]]
-- [[13. Data Model]]
-- [[14. API Specification]]
-- [[15. Release Plan]]
-
-## 🛠 Technology Stack
-
-- Frontend: Next.js
-- UI: shadcn/ui
-- Styling: Tailwind CSS
-- Icons: Lucide Icons
-- Database: SQLite
-- ORM: Prisma
-
-## 📍 Project Status
-
-**Prototype Development**
-
-Dokumentasi ini digunakan sebagai Single Source of Truth untuk tim selama proses pengembangan SIMPAY.
+| Role | Name |
+|---|---|
+| Product Owner | |
+| Product/UX | |
+| Engineer | |
+| Engineer | |
+| Engineer | |
