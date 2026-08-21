@@ -4,7 +4,7 @@
 
 ### Name
 
-Dr. Andi — Dokter Umum
+dr. Raniisyana Romula Rekkers — Dokter Umum
 
 ### Profile
 
